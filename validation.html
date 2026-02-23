@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>
+        DIC cafe
+    </title>
+    <link href="css/normalize.css" rel="stylesheet" />
+    <link href="css/contact_validation.css" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;700&amp;display=swap"
+        rel="stylesheet" />
+</head>
+
+<body>
+    <section class="section_inner">
+        <div class="section_title">
+            <h1>
+                CONTACT
+            </h1>
+            <p>
+                inquiry
+            </p>
+        </div>
+        <form action="#" id="form" method="POST">
+            <table class="contact">
+                <tr class="contact_line">
+                    <td class="contact_sign">
+                        <label for="name">
+                            Name
+                        </label>
+                    </td>
+                    <td class="contact_input">
+                        <input id="name" name="name" type="text" />
+                    </td>
+                </tr>
+                <tr class="contact_line">
+                    <td class="contact_sign">
+                        <label for="email">
+                            Email
+                        </label>
+                    </td>
+                    <td class="contact_input">
+                        <input id="email" name="email" type="email" />
+                    </td>
+                </tr>
+                <tr class="contact_line">
+                    <td class="contact_sign">
+                        <label for="email_confirm">
+                            CONFIRM EMAIL
+                        </label>
+                    </td>
+                    <td class="contact_input">
+                        <input id="email_confirm" name="email_confirm" type="email" />
+                    </td>
+                </tr>
+                <tr class="contact_content">
+                    <td class="contact_sign">
+                        <label for="content">
+                            Contents
+                        </label>
+                    </td>
+                    <td class="contact_input">
+                        <textarea id="content" name="content"></textarea>
+                    </td>
+                </tr>
+            </table>
+            <div class="contact_btn_area">
+                <button class="contact_btn reset_btn" type="reset">
+                    reset
+                </button>
+                <button class="contact_btn submit_btn" type="submit">
+                    Send
+                </button>
+            </div>
+        </form>
+    </section>
+    <script src="javascripts/validation.js" type="text/javascript">
+    </script>
+</body>
+
+</html>
